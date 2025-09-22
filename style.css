@@ -1,0 +1,47 @@
+/*************** Reset *********************/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+/************************/
+main {
+  padding: 15px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+.category_list_container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+button {
+  padding: 20px 40px;
+  border-radius: 8px;
+  background-color: red;
+  cursor: pointer;
+}
+
+a {
+  color: black;
+}
+.product_list_container {
+  padding: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+article {
+  display: grid;
+  grid-template-rows: subgrid;
+  grid-row: span 4;
+  gap: 10px;
+}
