@@ -9,7 +9,41 @@
 </head>
 
 <body>
+    <header>
+        <div class="logo">
+            <a href="index.html">FashionRUs</a>
+        </div>
+        <nav>
+            <ul class="menu">
+                <li><a href="index.html">Categories</a></li>
+                <li><a href="produktliste.html">Product list</a></li>
+                <li><a class="active" href="produkt.html">Product</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="produkt_side">
+            <div class="produkt_billede">
+                <img src="https://kea-alt-del.dk/t7/images/webp/640/1163.webp" alt="top">
+            </div>
 
+            <div class="produkt_info">
+                <h2>Product Information</h2>
+                <p><strong>Model name:</strong> Sahara Team India Fanwear Round Neck Jersey</p>
+                <p><strong>Color:</strong> Blue</p>
+                <p><strong>Brand:</strong> Nike</p>
+
+                <label for="size">Choose a size</label>
+                <select name="size" id="size">
+                    <option value="s">S</option>
+                    <option value="m">M</option>
+                    <option value="l">L</option>
+                </select>
+
+                <button class="add_to_basket">Add to Basket</button>
+            </div>
+        </section>
+    </main>
 </body>
 
 </html>
