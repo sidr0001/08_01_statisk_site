@@ -149,6 +149,9 @@ article {
 .produkt_info p {
   margin: 8px 0;
 }
+.produkt_info {
+  margin-top: 120px;
+}
 
 label {
   display: block;
