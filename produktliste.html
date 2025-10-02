@@ -4,6 +4,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Aleo:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Viaoda+Libre&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
     <title>Produktliste</title>
     <link rel="stylesheet" href="style.css">
 </head>
@@ -21,9 +31,15 @@
             </ul>
         </nav>
     </header>
-    <main id="product_list">
-        <h1>Sporting Goods</h1>
-        <section class="product_list_container">
+    <main>
+        <section class="buttons">
+            <button class="filter" data-gender="All">All</button>
+            <button class="filter" data-gender="Unisex">Unisex</button>
+            <button class="filter" data-gender="Women">Women</button>
+            <button class="filter" data-gender="Men">Men</button>
+        </section>
+        <section id="product_list"></section>
+        <!-- <section class="product_list_container">
             <article>
                 <div>
                     <img src="https://kea-alt-del.dk/t7/images/webp/640/1163.webp" alt="top">
@@ -62,7 +78,7 @@
                 <p>DKK 895,-</p>
                 <a href="produkt.html">Read More</a>
             </article>
-        </section>
+        </section> -->
     </main>
     <script src="produktliste.js"></script>
 </body>
