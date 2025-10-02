@@ -1,7 +1,9 @@
 console.log("produkt loaded...");
 
-const id = 1163;
-const productUrl = "https://kea-alt-del.dk/t7/api/products/" + id;
+// const id = 1163;
+
+const id = new URLSearchParams(window.location.search).get("id");
+const productUrl = `https://kea-alt-del.dk/t7/api/products/${id}`;
 const productcontainer = document.querySelector("#productContainer");
 
 console.log("product: ", productUrl);
@@ -22,8 +24,8 @@ function show(data) {
     <img src="https://kea-alt-del.dk/t7/images/webp/640/${id}.webp" alt="top" class="produkt_billede">
 <div class="produkt_info">
     <h2>${data.productdisplayname}</h2>
-    <p><strong>Brand:</strong>${data.brandname}</p>
-    <p><strong>Price:</strong>${data.price} ,-</p>
+    <p><strong>Brand: </strong>${data.brandname}</p>
+    <p><strong>Price: </strong>${data.price} ,-</p>
     <label for="size">Choose a size</label>
                 <select name="size" id="size">
                     <option value="s">S</option>

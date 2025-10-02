@@ -16,11 +16,11 @@ header {
   justify-content: space-between;
   align-items: center;
   padding: 20px;
-  background-color: rgb(255, 255, 255);
+  background-color: rgba(202, 194, 170, 0.258);
 }
 
 header .logo a {
-  color: red;
+  color: rgb(73, 102, 151);
   font-size: 2.5rem;
   text-decoration: none;
   font-weight: 400;
@@ -59,7 +59,14 @@ nav {
 }
 
 .menu a:hover {
-  color: red;
+  color: rgb(0, 149, 255);
+}
+
+header {
+  border-bottom: 1px solid black;
+}
+a.active {
+  color: rgb(0, 149, 255);
 }
 
 /************************/
@@ -74,18 +81,20 @@ h1 {
 h2 {
   margin-bottom: 20px;
 }
-.category_list_container {
+
+#categoryContainer {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 20px;
 }
 
 button {
-  padding: 25px 40px;
+  padding: 20px 30px;
   border-radius: 5px;
-  background-color: red;
+  background-color: rgb(202, 194, 170);
   cursor: pointer;
-  font-size: 16px;
+  font-size: 20px;
+  font-family: "Viaoda Libre", serif;
 }
 
 a {
@@ -94,7 +103,7 @@ a {
 .product_list_container {
   padding: 20px;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
   gap: 20px;
 }
 
@@ -154,6 +163,25 @@ article {
     grid-area: 1 / 1;
   }
 }
+.discounted_container {
+  display: none;
+}
+
+.discount .discounted_container {
+  display: flex;
+  justify-content: space-between;
+}
+
+.discount .price {
+  text-decoration: line-through;
+}
+
+.discounted_container p:nth-child(2) {
+  color: rgb(255, 255, 255);
+  background-color: rgb(255, 0, 0);
+  border: 1px solid black;
+  padding: 3px 5px;
+}
 /************produkt************/
 .produkt_side {
   display: grid;
@@ -163,7 +191,7 @@ article {
   padding: 40px;
 }
 .produkt_billede {
-  max-width: 100%;
+  max-width: 85%;
 }
 .produkt_info h2 {
   margin-top: 0;
@@ -193,5 +221,48 @@ select {
   color: white;
   border: none;
   border-radius: 6px;
+  font-family: "Aleo", serif;
 }
 /************************/
+.filter {
+  margin-top: 20px;
+  margin-left: 15px;
+  padding: 12px 20px;
+  font-size: 16px;
+  background-color: rgb(202, 194, 170);
+  color: rgb(2, 2, 2);
+  border: none;
+  border-radius: 6px;
+  border: 1px solid black;
+  font-family: "Aleo", serif;
+}
+.aleo {
+  font-family: "Aleo", serif;
+  font-style: normal;
+}
+.viaoda-libre-regular {
+  font-family: "Viaoda Libre", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.dm-serif-display-regular {
+  font-family: "DM Serif Display", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+h1 {
+  font-family: "DM Serif Display", serif;
+  color: black;
+}
+h2 {
+  font-family: "Viaoda Libre", serif;
+  color: black;
+}
+p {
+  font-family: "Aleo", serif;
+  color: black;
+}
+a {
+  font-family: "Viaoda Libre", serif;
+  color: black;
+}
